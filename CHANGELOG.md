@@ -11,6 +11,11 @@ when it merges.
 
 ## [Unreleased]
 
+### Fixed
+
+- Template app: macOS builds are ad-hoc signed, so downloaded apps are no longer
+  reported as "damaged".
+
 ### Added
 
 - Shared frontend config package `@myrras/rust-base-config` (ESLint, Prettier,
